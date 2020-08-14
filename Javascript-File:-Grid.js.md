@@ -16,8 +16,6 @@ Each individual component has it's own 'grid' and when a component is created a 
 
 7. calculateOffset(): If the component is not moving the .mousePressOffsetX will be updates to equal the '.sketch.mouseX/Y' value.
 
-8. resetOffset()
-
 
 
 
@@ -27,5 +25,5 @@ Each individual component has it's own 'grid' and when a component is created a 
 3. resize(): I didnt want to add too much of an explanation as the code describes the details, but is what's written not detailed enough? Should I explain what x and y are and the details of the update?
 4. calculateOffset(): I dont know what sketch.mouseX exactly is, I assume it is the coordinate of the mouse on the sketch? Not sure please clarify thank you
 6. getSize() seemed self explanatory so I omitted an explanation
-7. 
+7. **Explanation of what xOffset/yOffset, mousePressOffsetX/mousePressOffsetY is** 
 
