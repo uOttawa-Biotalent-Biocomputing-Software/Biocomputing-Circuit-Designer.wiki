@@ -1,3 +1,0 @@
-Edge.js can be found: website/biocomputingWebsite/simulationApp/static/simulationApp/edge.js
-
-Edge.js is responsible for ...
